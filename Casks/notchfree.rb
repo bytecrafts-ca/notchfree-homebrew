@@ -10,3 +10,4 @@ cask "notchfree" do
   uninstall delete: "/Applications/NotchFree.app",
             pkgutil: "com.notchfree.app"
 end
+
