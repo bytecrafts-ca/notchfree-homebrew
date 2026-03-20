@@ -1,6 +1,6 @@
 cask "notchfree" do
   version "0.1.0"
-  sha256 "11bade0bdf856652f5df50a1965f1eab7c3e4f55cf440bee9d26400b252178e0"
+  sha256 "43f0dfb320e5a716e3e8a81ecfd7081ff89df1600f336e03182da1bb2262f2b7"
 
   # Upload `NotchFree.pkg` to your GitHub Release at:
   # https://github.com/bytecrafts-ca/NotchFree/releases/download/v#{version}/NotchFree.pkg
