@@ -19,3 +19,4 @@ This repository contains a Homebrew cask for installing `NotchFree`.
 When you publish a new `NotchFree.pkg` (example: `v0.1.1`), update:
 - `version` in `Casks/notchfree.rb`
 - `sha256` in `Casks/notchfree.rb`
+
